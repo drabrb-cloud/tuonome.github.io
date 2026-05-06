@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Il Mio Sito</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+        header {
+            background-color: #111;
+            color: white;
+            padding: 20px;
+        }
+        section {
+            padding: 40px;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #111;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Il Mio Sito</h1>
+    <p>Benvenuto nel mio website</p>
+</header>
+
+<section>
+    <h2>Chi sono</h2>
+    <p>Scrivi qui una breve descrizione di te o del tuo progetto.</p>
+    
+    <a href="#" class="button">Contattami</a>
+</section>
+
+<footer>
+    <p>© 2026 - Il Mio Sito</p>
+</footer>
+
+</body>
+</html>
